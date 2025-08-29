@@ -1,0 +1,101 @@
+/* Fondo con logo del SENA como marca de agua */
+.task-app {
+  min-height: 100vh;
+  background: url("/logoSena.png") no-repeat center center fixed;
+  background-size: 300px;
+  background-color: #f4f6f9;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Modo oscuro */
+.task-app.dark {
+  background-color: #1e1e2f;
+  color: white;
+  background: url("/logoSena.png") no-repeat center center fixed, #1e1e2f;
+  background-size: 300px;
+}
+
+/* Header */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #014d43;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Botón modo oscuro */
+.dark-mode-btn {
+  background: rgb(13, 121, 163);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Input */
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.task-input button {
+  background: #009688;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Filtros */
+.task-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-filters button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Tabla */
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.task-table th,
+.task-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.task-table th {
+  background: #014d43;
+  color: white;
+}
+
+.task-table .done {
+  text-decoration: line-through;
+  color: gray;
+}

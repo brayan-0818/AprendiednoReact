@@ -1,0 +1,69 @@
+.nosotros-page {
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1500&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.nosotros-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.nosotros-content {
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.nosotros-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #1565c0;
+}
+
+.nosotros-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.btn-nosotros {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #1565c0;
+  color: white;
+  border-radius: 30px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-nosotros:hover {
+  background: #0d47a1;
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
